@@ -49,7 +49,7 @@ py -3.13 -m venv .venv
 Запустить демонстрацию:
 
 ```powershell
-.\.venv\Scripts\python.exe main.py
+.\.venv\Scripts\python.exe stage_02_environment/main.py
 ```
 
 ## Научная основа
