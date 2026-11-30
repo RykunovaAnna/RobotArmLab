@@ -1,0 +1,15 @@
+
+# Виртуальное окружение
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# VS Code
+.vscode/
+
+# Временные файлы
+.pytest_cache/
+*.log
