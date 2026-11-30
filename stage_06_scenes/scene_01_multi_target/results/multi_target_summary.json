@@ -1,0 +1,60 @@
+{
+  "scene": "01_multi_target",
+  "robot": "KUKA iiwa 7-DOF",
+  "simulator": "PyBullet DIRECT",
+  "goals": [
+    {
+      "goal": 1,
+      "target_xyz_m": [
+        0.6375560760498047,
+        0.17629215121269226,
+        0.8164064288139343
+      ],
+      "final_xyz_m": [
+        0.6383776664733887,
+        0.17639723420143127,
+        0.8172274827957153
+      ],
+      "final_position_error_m": 0.0011662687939088822,
+      "success": true,
+      "final_joint_limits_ok": true
+    },
+    {
+      "goal": 2,
+      "target_xyz_m": [
+        0.6582803726196289,
+        -0.2171706110239029,
+        0.7439064979553223
+      ],
+      "final_xyz_m": [
+        0.6583040952682495,
+        -0.21692633628845215,
+        0.7439248561859131
+      ],
+      "final_position_error_m": 0.00024610959970617507,
+      "success": true,
+      "final_joint_limits_ok": true
+    },
+    {
+      "goal": 3,
+      "target_xyz_m": [
+        0.5115427374839783,
+        0.2724786400794983,
+        0.9413958191871643
+      ],
+      "final_xyz_m": [
+        0.5116390585899353,
+        0.27210819721221924,
+        0.9412167072296143
+      ],
+      "final_position_error_m": 0.0004225952753026494,
+      "success": true,
+      "final_joint_limits_ok": true
+    }
+  ],
+  "all_goals_reached": true,
+  "tolerance_m": 0.025,
+  "steps_per_goal": 600,
+  "time_step_s": 0.004166666666666667,
+  "note": "Targets are derived from FK of predefined valid configurations; position-only IK controls the robot."
+}
