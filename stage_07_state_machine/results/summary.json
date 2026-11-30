@@ -1,0 +1,33 @@
+{
+  "stage": 7,
+  "simulator": "PyBullet DIRECT",
+  "robot": "KUKA iiwa",
+  "fault_injection": "command dropout on first attempt",
+  "unreachable_goal_policy": "immediate safe stop without retry",
+  "results": [
+    {
+      "scenario": "normal",
+      "mode": "normal",
+      "success": true,
+      "attempts": 1,
+      "final_error_m": 1.174109383078241e-05,
+      "tolerance_m": 0.025
+    },
+    {
+      "scenario": "transient_fault",
+      "mode": "transient",
+      "success": true,
+      "attempts": 2,
+      "final_error_m": 1.174109383078241e-05,
+      "tolerance_m": 0.025
+    },
+    {
+      "scenario": "unreachable_goal",
+      "mode": "unreachable",
+      "success": false,
+      "attempts": 0,
+      "final_error_m": 2.653736407142565,
+      "tolerance_m": 0.025
+    }
+  ]
+}

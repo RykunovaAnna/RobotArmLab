@@ -1,0 +1,18 @@
+﻿scenario,time_s,state,attempt,error_m,detail
+normal,0.0,INIT,0,0.2650276173441664,robot loaded
+normal,0.0,PLAN,0,0.2650276173441664,checking goal reachability
+normal,0.0,EXECUTE,1,0.2650276173441664,position control
+normal,2.0,VERIFY,1,1.174109383078241e-05,check end-effector position
+normal,2.0,SUCCESS,1,1.174109383078241e-05,target reached
+transient_fault,0.0,INIT,0,0.2650276173441664,robot loaded
+transient_fault,0.0,PLAN,0,0.2650276173441664,checking goal reachability
+transient_fault,0.0,EXECUTE,1,0.2650276173441664,position control
+transient_fault,0.5,FAULT_DETECTED,1,0.2650220689351581,injected command dropout
+transient_fault,0.5,RETRY,1,0.2650220689351581,replan and resend command
+transient_fault,0.5,EXECUTE,2,0.2650220689351581,position control
+transient_fault,2.5,VERIFY,2,1.174109383078241e-05,check end-effector position
+transient_fault,2.5,SUCCESS,2,1.174109383078241e-05,target reached
+unreachable_goal,0.0,INIT,0,2.653736407142565,robot loaded
+unreachable_goal,0.0,PLAN,0,2.653736407142565,checking goal reachability
+unreachable_goal,0.0,FAULT_DETECTED,0,2.653736407142565,target outside conservative workspace bound
+unreachable_goal,0.0,SAFE_STOP,0,2.653736407142565,unreachable goal; no motion commanded
