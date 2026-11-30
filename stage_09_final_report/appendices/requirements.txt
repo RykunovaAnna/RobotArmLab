@@ -1,0 +1,16 @@
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+llvmlite==0.48.0
+ManipulaPy==1.4.2
+matplotlib==3.11.2
+numba==0.66.0
+numpy==2.4.6
+packaging==26.4
+pillow==13.0.0
+pybullet==3.2.7
+pyparsing==3.3.3
+python-dateutil==4.0.0
+scipy==1.18.1
+tzdata==2026.6

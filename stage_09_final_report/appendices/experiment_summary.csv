@@ -1,0 +1,4 @@
+﻿scenario,runs,successful,mean_metric,metric_unit,notes
+multi_target,10,10,3.5738157,mm mean maximum target error,Baseline 9/10; retry applied
+obstacle_avoidance,10,10,27.7,mean RRT-Connect iterations,0 recorded obstacle contacts
+pick_and_place,10,10,4.49419957,mm mean object position error,Virtual fixed-constraint grasp
