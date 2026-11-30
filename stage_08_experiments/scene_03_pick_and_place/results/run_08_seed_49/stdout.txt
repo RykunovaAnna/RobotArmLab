@@ -1,0 +1,69 @@
+approach: joint error 0.00001 rad
+descend_to_grasp: joint error 0.00002 rad
+lift: joint error 0.00001 rad
+transfer: joint error 0.00001 rad
+lower_to_place: joint error 0.02093 rad
+pre-release object error: 0.00394 m
+retreat: joint error 0.00001 rad
+{
+  "scene": "03_pick_and_place",
+  "seed": 49,
+  "robot": "KUKA iiwa 7-DOF",
+  "simulator": "PyBullet DIRECT",
+  "grasp_model": "virtual fixed constraint; no physical gripper",
+  "pick_xyz_m": [
+    0.5852276682853699,
+    0.1469746083021164,
+    0.7056595683097839
+  ],
+  "target_place_xyz_m": [
+    0.5377486348152161,
+    -0.2737140953540802,
+    0.7056595683097839
+  ],
+  "actual_final_object_xyz_m": [
+    0.5406367011143107,
+    -0.2766862958256354,
+    0.7056487761528604
+  ],
+  "object_position_error_m": 0.004144275456787406,
+  "pre_release_object_position_error_m": 0.003941018946013072,
+  "object_drift_during_retreat_m": 2.5254004472126545e-07,
+  "final_object_speed_m_s": 1.2627371993115515e-07,
+  "lift_height_m": 0.1628788709640503,
+  "phases": [
+    {
+      "phase": "approach",
+      "joint_error_rad_norm": 9.339910729468566e-06,
+      "within_tolerance": true
+    },
+    {
+      "phase": "descend_to_grasp",
+      "joint_error_rad_norm": 1.7414038963302345e-05,
+      "within_tolerance": true
+    },
+    {
+      "phase": "lift",
+      "joint_error_rad_norm": 1.4014661610318174e-05,
+      "within_tolerance": true
+    },
+    {
+      "phase": "transfer",
+      "joint_error_rad_norm": 1.4019715217665619e-05,
+      "within_tolerance": true
+    },
+    {
+      "phase": "lower_to_place",
+      "joint_error_rad_norm": 0.020928217018731318,
+      "within_tolerance": true
+    },
+    {
+      "phase": "retreat",
+      "joint_error_rad_norm": 9.339910730325659e-06,
+      "within_tolerance": true
+    }
+  ],
+  "success": true,
+  "limitations": "Virtual grasp; robot-object collision disabled; no gripper force or obstacle/self-collision certification"
+}
+Saved: D:\RobotArmLab\stage_08_experiments\scene_03_pick_and_place\results\run_08_seed_49

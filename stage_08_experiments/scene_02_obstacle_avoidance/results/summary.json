@@ -1,0 +1,23 @@
+{
+  "stage": 8,
+  "series": "scene_02_obstacle_avoidance",
+  "configurations": 10,
+  "success_count": 10,
+  "success_rate": 1.0,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "mean_wall_time_s": 1.582532,
+  "mean_successful_rrt_iterations": 27.7,
+  "observed_contacts_total": 0,
+  "note": "Failures have no execution metrics when planning stops before motion. Obstacle is automatically selected per run; goals vary slightly with seed. Collision checks cover robot-obstacle only, not self-collisions or ground. Wall time includes subprocess startup, planning, simulation and plot creation."
+}

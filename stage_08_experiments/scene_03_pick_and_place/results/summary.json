@@ -1,0 +1,23 @@
+{
+  "stage": 8,
+  "series": "scene_03_pick_and_place",
+  "configurations": 10,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "success_count": 10,
+  "success_rate": 1.0,
+  "mean_object_error_m": 0.004494199570207361,
+  "mean_wall_time_s": 1.4498328000016045,
+  "mean_successful_object_error_m": 0.004494199570207361,
+  "note": "Ten seeded pick/place joint-pose variations. Virtual fixed constraint, not physical grasp; robot-object and robot-support collisions disabled. Wall time includes subprocess startup, simulation and plotting. Failures are preserved per run."
+}

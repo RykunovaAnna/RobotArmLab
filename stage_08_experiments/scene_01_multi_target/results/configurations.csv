@@ -1,0 +1,11 @@
+config,seed,goals,successful_goals,success,max_error_m,mean_error_m,wall_time_s,simulated_time_s,retries,joint_limits_ok,obstacle_collisions,note
+1,42,3,3,True,0.0022024519711087193,0.0016857229019394727,0.11563419998856261,7.5,0,True,,No obstacles in scene 1; collision metric not applicable
+2,42,3,3,True,0.001472186446849927,0.0012647445827028338,0.1188356000056956,7.5,0,True,,No obstacles in scene 1; collision metric not applicable
+3,42,3,3,True,0.0028791485448951765,0.002101134215694015,0.1297238999977708,7.5,0,True,,No obstacles in scene 1; collision metric not applicable
+4,42,3,3,True,0.0029712902227164526,0.0021166975452611082,0.12377679999917746,7.5,0,True,,No obstacles in scene 1; collision metric not applicable
+5,42,3,3,True,0.004214257959697805,0.003378704202570212,0.16542599999229424,10.0,1,True,,No obstacles in scene 1; collision metric not applicable
+6,42,3,3,True,0.0019429756933701157,0.0012942325368655934,0.1161914000113029,7.5,0,True,,No obstacles in scene 1; collision metric not applicable
+7,42,3,3,True,0.008541997721950545,0.0036371192048109194,0.11515030000009574,7.5,0,True,,No obstacles in scene 1; collision metric not applicable
+8,42,3,3,True,0.007415998948340951,0.0032410409695561395,0.11971089997678064,7.5,0,True,,No obstacles in scene 1; collision metric not applicable
+9,42,3,3,True,0.0025606312054173306,0.0013210782034410288,0.13421859999652952,7.5,0,True,,No obstacles in scene 1; collision metric not applicable
+10,42,3,3,True,0.0015372182868427845,0.0007999619457282255,0.12046269999700598,7.5,0,True,,No obstacles in scene 1; collision metric not applicable

@@ -1,0 +1,61 @@
+{
+  "scene": "03_pick_and_place",
+  "seed": 43,
+  "robot": "KUKA iiwa 7-DOF",
+  "simulator": "PyBullet DIRECT",
+  "grasp_model": "virtual fixed constraint; no physical gripper",
+  "pick_xyz_m": [
+    0.5862135887145996,
+    0.14299185574054718,
+    0.7056595683097839
+  ],
+  "target_place_xyz_m": [
+    0.5550840497016907,
+    -0.23658964037895203,
+    0.7056596279144287
+  ],
+  "actual_final_object_xyz_m": [
+    0.5567319248101381,
+    -0.2386426257351241,
+    0.7056483487937482
+  ],
+  "object_position_error_m": 0.002632559299286713,
+  "pre_release_object_position_error_m": 0.003646431945491098,
+  "object_drift_during_retreat_m": 1.4793460208365952e-06,
+  "final_object_speed_m_s": 7.40099740810805e-07,
+  "lift_height_m": 0.1628788709640503,
+  "phases": [
+    {
+      "phase": "approach",
+      "joint_error_rad_norm": 9.339910729468566e-06,
+      "within_tolerance": true
+    },
+    {
+      "phase": "descend_to_grasp",
+      "joint_error_rad_norm": 1.7414038963302345e-05,
+      "within_tolerance": true
+    },
+    {
+      "phase": "lift",
+      "joint_error_rad_norm": 1.4014695406830112e-05,
+      "within_tolerance": true
+    },
+    {
+      "phase": "transfer",
+      "joint_error_rad_norm": 1.4019480782499608e-05,
+      "within_tolerance": true
+    },
+    {
+      "phase": "lower_to_place",
+      "joint_error_rad_norm": 0.020486202459867566,
+      "within_tolerance": true
+    },
+    {
+      "phase": "retreat",
+      "joint_error_rad_norm": 9.339910730325657e-06,
+      "within_tolerance": true
+    }
+  ],
+  "success": true,
+  "limitations": "Virtual grasp; robot-object collision disabled; no gripper force or obstacle/self-collision certification"
+}

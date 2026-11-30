@@ -1,0 +1,31 @@
+{
+  "scene": "02_obstacle_avoidance",
+  "robot": "KUKA iiwa 7-DOF",
+  "simulator": "PyBullet DIRECT",
+  "seed": 46,
+  "obstacle_center_xyz_m": [
+    0.6122097969055176,
+    0.15283624827861786,
+    0.6053751111030579
+  ],
+  "obstacle_half_extents_m": [
+    0.065,
+    0.065,
+    0.065
+  ],
+  "collision_check": "PyBullet getClosestPoints(robot, obstacle) checks all robot links, with 25 mm planning margin",
+  "naive_path_colliding_samples": 96,
+  "naive_path_samples": 101,
+  "rrt_iterations": 14,
+  "rrt_nodes": 13,
+  "planner": "Bidirectional RRT-Connect",
+  "smoothed_waypoints": 4,
+  "joint_path_length_rad": 1.7029558108014504,
+  "executed_samples": 1500,
+  "actual_obstacle_contact_steps": 0,
+  "min_observed_signed_distance_m": 0.027285598995596468,
+  "final_joint_error_rad_norm": 2.3670247926206073e-05,
+  "final_ee_position_error_m": 1.0111774713387266e-05,
+  "success": true,
+  "note": "Static obstacle only. The planner checks robot-obstacle proximity, not self-collisions or ground contacts."
+}

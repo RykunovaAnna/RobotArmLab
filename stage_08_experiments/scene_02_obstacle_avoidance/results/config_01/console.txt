@@ -1,0 +1,36 @@
+RRT-Connect found a path in 14 iterations; nodes: 16
+{
+  "scene": "02_obstacle_avoidance",
+  "robot": "KUKA iiwa 7-DOF",
+  "simulator": "PyBullet DIRECT",
+  "seed": 42,
+  "obstacle_center_xyz_m": [
+    0.617773175239563,
+    0.1435113400220871,
+    0.5847412943840027
+  ],
+  "obstacle_half_extents_m": [
+    0.05,
+    0.05,
+    0.05
+  ],
+  "collision_check": "PyBullet getClosestPoints(robot, obstacle) checks all robot links, with 25 mm planning margin",
+  "naive_path_colliding_samples": 88,
+  "naive_path_samples": 101,
+  "rrt_iterations": 14,
+  "rrt_nodes": 16,
+  "planner": "Bidirectional RRT-Connect",
+  "smoothed_waypoints": 4,
+  "joint_path_length_rad": 1.6191748625897573,
+  "executed_samples": 1446,
+  "actual_obstacle_contact_steps": 0,
+  "min_observed_signed_distance_m": 0.032295924535613876,
+  "final_joint_error_rad_norm": 2.2639066117648257e-05,
+  "final_ee_position_error_m": 9.595051968198827e-06,
+  "success": true,
+  "note": "Static obstacle only. The planner checks robot-obstacle proximity, not self-collisions or ground contacts."
+}
+Saved: D:\RobotArmLab\stage_08_experiments\scene_02_obstacle_avoidance\results\config_01
+
+--- STDERR ---
+pybullet build time: Nov 30 2026 19:55:39
